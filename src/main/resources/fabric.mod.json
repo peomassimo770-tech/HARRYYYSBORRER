@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bacchetta",
+  "version": "${version}",
+  "name": "Bacchetta Magica",
+  "description": "Una bacchetta magica realistica con oltre 40 incantesimi, scie e effetti.",
+  "authors": ["Tu"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["it.bacchetta.BacchettaMod"],
+    "client": ["it.bacchetta.client.BacchettaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
